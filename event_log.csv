@@ -1,0 +1,79 @@
+timestamp,event_type,user_id,extra
+2025-12-02T19:15:26.716897,view_landing,user_tw2l02gj4nq,{}
+2025-12-02T19:15:28.144384,view_upload,user_tw2l02gj4nq,{}
+2025-12-02T19:38:09.226098,view_landing,user_tw2l02gj4nq,{}
+2025-12-02T19:38:10.864310,view_upload,user_tw2l02gj4nq,{}
+2025-12-02T19:38:19.847984,upload_started,user_tw2l02gj4nq,"{'filename': 'MRI_test_bill.pdf', 'size': 16056}"
+2025-12-02T19:38:19.893301,upload_success,user_tw2l02gj4nq,{'filename': 'MRI_test_bill.pdf'}
+2025-12-02T19:38:43.032475,upload_started,user_tw2l02gj4nq,"{'filename': 'MRI_test_bill.pdf', 'size': 16056}"
+2025-12-02T19:38:43.074285,upload_success,user_tw2l02gj4nq,{'filename': 'MRI_test_bill.pdf'}
+2025-12-02T19:38:44.429715,upload_started,user_tw2l02gj4nq,"{'filename': 'MRI_test_bill.pdf', 'size': 16056}"
+2025-12-02T19:38:44.466641,upload_success,user_tw2l02gj4nq,{'filename': 'MRI_test_bill.pdf'}
+2025-12-02T19:40:04.079174,view_landing,user_tw2l02gj4nq,{}
+2025-12-02T19:40:05.210120,view_sample,user_tw2l02gj4nq,{}
+2025-12-02T19:40:06.944179,view_decoded,user_tw2l02gj4nq,{}
+2025-12-02T19:40:08.240734,view_pricing,user_tw2l02gj4nq,{}
+2025-12-02T19:40:39.842704,view_decoded,user_tw2l02gj4nq,{}
+2025-12-02T19:40:39.989812,view_sample,user_tw2l02gj4nq,{}
+2025-12-02T19:40:40.609614,view_landing,user_tw2l02gj4nq,{}
+2025-12-02T19:40:41.546875,view_upload,user_tw2l02gj4nq,{}
+2025-12-02T19:40:44.944105,upload_started,user_tw2l02gj4nq,"{'filename': 'MRI_test_bill.pdf', 'size': 16056}"
+2025-12-02T19:40:44.987078,upload_success,user_tw2l02gj4nq,{'filename': 'MRI_test_bill.pdf'}
+2025-12-02T19:48:57.005446,view_landing,user_tw2l02gj4nq,{}
+2025-12-02T19:51:24.662593,view_upload,user_tw2l02gj4nq,{}
+2025-12-02T19:51:31.462288,upload_started,user_tw2l02gj4nq,"{'filename': 'MRI_test_bill.pdf', 'size': 16056}"
+2025-12-02T19:51:31.497270,upload_success,user_tw2l02gj4nq,{'filename': 'MRI_test_bill.pdf'}
+2025-12-02T19:59:01.351716,view_landing,user_tw2l02gj4nq,{}
+2025-12-02T20:05:49.252455,view_landing,user_tw2l02gj4nq,{}
+2025-12-02T20:05:51.394615,view_sample,user_tw2l02gj4nq,{}
+2025-12-02T20:05:53.045311,view_decoded,user_tw2l02gj4nq,{}
+2025-12-02T20:05:53.829023,view_pricing,user_tw2l02gj4nq,{}
+2025-12-02T20:05:55.345704,view_checkout,user_tw2l02gj4nq,{}
+2025-12-02T20:05:56.461609,view_confirmation,user_tw2l02gj4nq,{}
+2025-12-02T20:05:57.711782,view_landing,user_tw2l02gj4nq,{}
+2025-12-02T20:05:58.427032,view_upload,user_tw2l02gj4nq,{}
+2025-12-02T20:06:02.091578,upload_started,user_tw2l02gj4nq,"{'filename': 'MRI_test_bill.pdf', 'size': 16056}"
+2025-12-02T20:06:02.116814,view_upload_decoded,user_tw2l02gj4nq,{}
+2025-12-02T20:06:02.117051,upload_success,user_tw2l02gj4nq,{'filename': 'MRI_test_bill.pdf'}
+2025-12-02T20:06:17.010470,view_upload_pricing,user_tw2l02gj4nq,{}
+2025-12-02T20:06:31.494761,view_checkout,user_tw2l02gj4nq,{}
+2025-12-02T20:06:34.027060,view_confirmation,user_tw2l02gj4nq,{}
+2025-12-02T20:06:35.927131,view_landing,user_tw2l02gj4nq,{}
+2025-12-02T20:10:00.190008,view_landing,user_tw2l02gj4nq,{}
+2025-12-02T20:10:01.858703,view_upload,user_tw2l02gj4nq,{}
+2025-12-02T20:10:06.942034,upload_started,user_tw2l02gj4nq,"{'filename': 'test_bill_ER.pdf', 'size': 16141}"
+2025-12-02T20:10:06.965477,view_upload_decoded,user_tw2l02gj4nq,{}
+2025-12-02T20:10:06.966421,upload_success,user_tw2l02gj4nq,{'filename': 'test_bill_ER.pdf'}
+2025-12-02T20:10:17.707276,view_upload_pricing,user_tw2l02gj4nq,{}
+2025-12-02T20:10:20.309927,view_checkout,user_tw2l02gj4nq,{}
+2025-12-02T20:10:21.274443,view_confirmation,user_tw2l02gj4nq,{}
+2025-12-02T20:10:22.709569,view_landing,user_tw2l02gj4nq,{}
+2025-12-02T20:10:24.242230,view_upload,user_tw2l02gj4nq,{}
+2025-12-02T20:10:28.325341,upload_started,user_tw2l02gj4nq,"{'filename': 'test_bill_outpatient.pdf', 'size': 16260}"
+2025-12-02T20:10:28.372416,upload_success,user_tw2l02gj4nq,{'filename': 'test_bill_outpatient.pdf'}
+2025-12-02T20:10:28.372067,view_upload_decoded,user_tw2l02gj4nq,{}
+2025-12-02T20:10:44.575105,view_upload_pricing,user_tw2l02gj4nq,{}
+2025-12-02T20:10:48.490523,view_checkout,user_tw2l02gj4nq,{}
+2025-12-02T20:10:50.775036,view_confirmation,user_tw2l02gj4nq,{}
+2025-12-02T20:10:51.958369,view_landing,user_tw2l02gj4nq,{}
+2025-12-03T00:50:45.769685,view_landing,user_eivmtwo0lpq,{}
+2025-12-03T00:50:50.217138,view_sample,user_eivmtwo0lpq,{}
+2025-12-03T00:50:51.604058,view_decoded,user_eivmtwo0lpq,{}
+2025-12-03T00:50:52.318932,view_pricing,user_eivmtwo0lpq,{}
+2025-12-03T00:50:56.618642,view_checkout,user_eivmtwo0lpq,{}
+2025-12-03T00:51:17.388418,view_confirmation,user_eivmtwo0lpq,{}
+2025-12-03T00:51:37.018929,view_landing,user_eivmtwo0lpq,{}
+2025-12-03T00:51:40.922149,view_upload,user_eivmtwo0lpq,{}
+2025-12-03T00:52:07.603506,upload_started,user_eivmtwo0lpq,"{'filename': 'test_bill_ER.pdf', 'size': 16141}"
+2025-12-03T00:52:07.625592,upload_success,user_eivmtwo0lpq,{'filename': 'test_bill_ER.pdf'}
+2025-12-03T00:52:07.625507,view_upload_decoded,user_eivmtwo0lpq,{}
+2025-12-03T00:52:19.822226,view_upload_pricing,user_eivmtwo0lpq,{}
+2025-12-03T00:52:23.652226,view_checkout,user_eivmtwo0lpq,{}
+2025-12-03T00:52:25.084914,view_confirmation,user_eivmtwo0lpq,{}
+2025-12-03T00:52:29.722421,view_landing,user_eivmtwo0lpq,{}
+2025-12-03T00:52:30.368436,view_upload,user_eivmtwo0lpq,{}
+2025-12-03T00:52:33.602125,upload_started,user_eivmtwo0lpq,"{'filename': 'test_bill_MRI.pdf', 'size': 16056}"
+2025-12-03T00:52:33.637160,view_upload_decoded,user_eivmtwo0lpq,{}
+2025-12-03T00:52:33.637536,upload_success,user_eivmtwo0lpq,{'filename': 'test_bill_MRI.pdf'}
+2025-12-03T00:53:04.971345,view_upload,user_eivmtwo0lpq,{}
+2025-12-03T00:53:06.435385,view_landing,user_eivmtwo0lpq,{}
